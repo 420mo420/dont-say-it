@@ -6,28 +6,16 @@ Feuerwerk|Rakete|Himmel|bunt|knallen|Mitternacht
 Böller|knallen|laut|anzünden|Lunte|Silvester
 Wunderkerze|Funken|anzünden|Draht|halten|sprühen
 Bleigießen|schmelzen|Löffel|Wasser|Zukunft|Figur
-Countdown|zählen|zehn|rückwärts|null|Start
-Neujahrsvorsatz|vornehmen|abnehmen|Rauchen|Januar|durchhalten
-Sektkorken|Flasche|knallen|öffnen|fliegen|Verschluss
 Raclette|Käse|Pfännchen|schmelzen|Kartoffeln|Tischgrill
-Fondue|Topf|Spieß|Käse|eintauchen|Brot
-Mitternachtskuss|küssen|zwölf|Lippen|Uhr|Partner
 Konfetti|Papier|bunt|werfen|Schnipsel|Karneval
 Luftschlange|Papier|pusten|Karneval|bunt|Rolle
 Partyhut|Kopf|spitz|Geburtstag|aufsetzen|Gummiband
 Bowle|Früchte|Schüssel|Alkohol|Kelle|Erdbeeren
-Türsteher|Club|reinlassen|breit|Eingang|Ausweis
-Garderobe|Jacke|aufhängen|abgeben|Nummer|Mantel
-Tanzfläche|bewegen|Musik|Club|Disco|Füße
-DJ|Musik|auflegen|Platten|Mischpult|Club
 Karaoke|singen|Mikrofon|Text|Bildschirm|Japan
 Polonaise|Schlange|Schultern|hintereinander|tanzen|Hochzeit
 Discokugel|Decke|glitzern|Spiegel|drehen|rund
 Schnapsglas|klein|trinken|Shot|Tequila|zwei Zentiliter
 Bierpong|Becher|Ball|werfen|Tisch|trinken
-Feuerwehr|löschen|Brand|rot|Schlauch|112
-Glücksschwein|rosa|Marzipan|Tier|Neujahr|Talisman
-Schornsteinfeger|schwarz|Kamin|Glück|Dach|Ruß
 Kleeblatt|vier|grün|Glück|Wiese|Pflanze
 Hufeisen|Pferd|Tür|Glück|Metall|Schmied
 Nachbar|nebenan|Wand|wohnen|Haus|beschweren
@@ -35,7 +23,6 @@ Ruhestörung|laut|Polizei|Nachbar|Musik|Nacht
 Heimweg|gehen|zurück|Taxi|Nacht|Bett
 Gastgeber|einladen|Haus|Party|Besuch|bewirten
 Nudelsalat|Mayonnaise|Schüssel|Party|Pasta|Beilage
-Mitternachtssnack|essen|Kühlschrank|spät|Hunger|Nacht
 Playlist|Lieder|Musik|Liste|abspielen|Streaming
 Absacker|letzter|trinken|Abend|Glas|Bar
 Junggesellenabschied|Hochzeit|Bräutigam|saufen|T-Shirts|Bauchladen
@@ -43,16 +30,10 @@ Filmriss|Erinnerung|saufen|gestern|Alkohol|vergessen
 Kater|Alkohol|Kopfschmerzen|Aspirin|morgens|Tier
 Konterbier|Kater|morgens|Alkohol|weitertrinken|helfen
 Kotzen|übergeben|Kloschüssel|Alkohol|schlecht|Magen
-Schnapsidee|Alkohol|dumm|Einfall|betrunken|Plan
-Wildpinkler|Baum|Blase|draußen|Mann|Strafe
-Dixi-Klo|Festival|Plastik|stinken|Baustelle|blau
 Joint|kiffen|Gras|rauchen|drehen|Papers
 Fressflash|kiffen|Hunger|Chips|Kühlschrank|bekifft
-Ausnüchterungszelle|Polizei|betrunken|Nacht|schlafen|Gitter
 ` },
 { id: "alltag", name: "Alltag", karten: `
-Wecker|klingeln|morgens|aufstehen|Uhr|schlafen
-Zahnbürste|putzen|Mund|Bad|Borsten|Paste
 Staubsauger|Boden|saugen|Beutel|putzen|Teppich
 Waschmaschine|Wäsche|Trommel|schleudern|sauber|Kleidung
 Steckdose|Strom|Kabel|Wand|Stecker|laden
@@ -61,7 +42,6 @@ Parkticket|Auto|Strafe|zahlen|Automat|Scheibe
 Stau|Autobahn|stehen|Autos|warten|Verkehr
 Fahrschule|Führerschein|Auto|lernen|Lehrer|Prüfung
 Blitzer|schnell|Foto|Auto|Strafe|Polizei
-Supermarkt|einkaufen|Kasse|Lebensmittel|Wagen|Regal
 Pfandflasche|Automat|zurück|Geld|25 Cent|leer
 Kassenbon|Zettel|bezahlen|Einkauf|Quittung|Papier
 Umzug|Kisten|Wohnung|tragen|neu|Freunde
@@ -70,11 +50,9 @@ Mülltrennung|gelber Sack|Papier|Tonne|Recycling|Abfall
 Steuererklärung|Finanzamt|Geld|Formular|Belege|Jahr
 Gehaltserhöhung|mehr|Geld|Chef|Lohn|Arbeit
 Mittagspause|Arbeit|essen|Kantine|zwölf|frei
-Montag|Wochentag|Woche|Anfang|Sonntag|Arbeit
 Homeoffice|zu Hause|Arbeit|Laptop|Büro|Jogginghose
 Praktikant|Kaffee|Firma|lernen|jung|Büro
 Drucker|Papier|Tinte|Computer|Büro|ausdrucken
-Passwort|geheim|einloggen|vergessen|Computer|Zeichen
 Warteschleife|Telefon|Musik|Hotline|dauern|Mitarbeiter
 Wartezimmer|Arzt|sitzen|Zeitschriften|Praxis|Patienten
 Zahnarzt|bohren|Mund|Angst|Karies|Praxis
@@ -88,16 +66,11 @@ Hausmeister|reparieren|Schule|Gebäude|Werkzeug|Treppenhaus
 Bohrmaschine|Loch|Wand|laut|Dübel|Werkzeug
 Klebeband|Rolle|abreißen|fest|Paket|haften
 Bügeleisen|heiß|Hemd|Falten|Brett|Dampf
-Kuscheltier|Kind|weich|Teddy|Bett|Plüsch
 Babysitter|Kind|aufpassen|Eltern|Abend|Geld
-Hausaufgaben|Schule|Lehrer|nachmittags|Heft|abschreiben
 Spickzettel|Schule|schummeln|Prüfung|klein|abschreiben
 Klassenfahrt|Schule|Bus|Jugendherberge|Lehrer|Woche
 Zeugnis|Noten|Schule|Schuljahr|Papier|Lehrer
 Haustier|Hund|Katze|füttern|Wohnung|Futter
-Goldfisch|Glas|schwimmen|Aquarium|orange|Gedächtnis
-Hamsterrad|laufen|Käfig|drehen|Tier|Alltag
-Maulwurf|Erde|blind|Hügel|graben|Garten
 Gartenzwerg|Mütze|Rasen|klein|Figur|Bart
 Rasenmäher|Gras|Garten|schneiden|laut|Sommer
 Gießkanne|Wasser|Pflanzen|Garten|Blumen|Tülle
@@ -110,7 +83,6 @@ Schluckauf|hicksen|Luft|erschrecken|Zwerchfell|anhalten
 Gänsehaut|kalt|Arme|Härchen|gruselig|frieren
 Muskelkater|Sport|Schmerzen|Training|Tag|Körper
 Ohrwurm|Lied|Kopf|Musik|Melodie|hängen
-Sommerzeit|Uhr|umstellen|Stunde|März|vor
 Vollmond|rund|Nacht|Himmel|Werwolf|hell
 Schneemann|Karotte|Winter|kalt|Kugeln|bauen
 Aprilscherz|erster|Witz|reinlegen|Frühling|Streich
@@ -119,10 +91,7 @@ Schwangerschaftstest|pinkeln|Streifen|Baby|positiv|Apotheke
 Ghosting|melden|verschwinden|antworten|Date|Geist
 Blind Date|treffen|unbekannt|Restaurant|sehen|verkuppeln
 Korb|abblitzen|flirten|nein|flechten|ablehnen
-Der Ex|Beziehung|früher|Schluss|Trennung|alt
-Eifersucht|Beziehung|kontrollieren|neidisch|Handy|fremdgehen
 Beziehungspause|Trennung|Zeit|Abstand|Paar|Auszeit
-Cellulite|Orangenhaut|Oberschenkel|Dellen|Creme|Frauen
 Bierbauch|dick|Mann|Wampe|trinken|Schwangerschaft
 Klobürste|Toilette|putzen|Streifen|Bad|schrubben
 Bremsstreifen|Unterhose|braun|Klo|Auto|abwischen
@@ -133,60 +102,40 @@ Mundgeruch|Zähne|stinken|Atem|Knoblauch|Kaugummi
 Stinkefinger|Mitte|Hand|zeigen|beleidigen|Autofahrer
 Klugscheißer|besserwissen|schlau|nerven|korrigieren|Streber
 Arschkriecher|schleimen|Chef|Hintern|einschmeicheln|Lob
-Weichei|Memme|feige|kochen|Mann|jammern
-Pantoffelheld|Frau|Hausschuhe|Mann|gehorchen|Ehe
 Schwiegermutter|Ehe|Frau|Drachen|Eltern|Besuch
 Lästern|reden|Rücken|schlecht|Tratsch|Freundin
 Fremdschämen|peinlich|andere|rot|Reality-TV|wegschauen
-Männerschnupfen|krank|jammern|Nase|sterben|Frau
 Sauna|schwitzen|heiß|Handtuch|nackt|Aufguss
 Whirlpool|blubbern|heiß|Wasser|Wellness|Düsen
 ` },
 { id: "essen", name: "Essen & Trinken", karten: `
 Döner|Fleisch|Brot|Soße|Türkei|Spieß
 Currywurst|Soße|rot|Imbiss|Pommes|Berlin
-Spiegelei|Pfanne|Huhn|gelb|braten|Frühstück
 Rührei|Pfanne|Huhn|verquirlen|braten|Frühstück
-Knoblauch|Vampir|Zehe|stinken|Atem|Knolle
-Zwiebel|weinen|schneiden|Schichten|scharf|Gemüse
 Avocado|grün|Kern|Toast|Guacamole|reif
 Ananas|Pizza|gelb|Hawaii|Frucht|Dose
 Wassermelone|rot|Kerne|Sommer|grün|Scheibe
 Banane|gelb|krumm|Affe|schälen|Frucht
 Essiggurke|sauer|Glas|grün|einlegen|Spreewald
 Spargel|weiß|Frühling|Stange|schälen|Hollandaise
-Grünkohl|Winter|Norddeutschland|Pinkel|Gemüse|Wurst
 Sauerkraut|Kohl|deutsch|Fass|Bratwurst|vergoren
 Kartoffelpuffer|Apfelmus|reiben|Pfanne|Fett|braten
 Bratwurst|Grill|Senf|Brötchen|Thüringen|Fleisch
-Schnitzel|paniert|Fleisch|Wien|klopfen|Zitrone
-Lasagne|Schichten|Nudeln|Hackfleisch|Ofen|Italien
 Sushi|Fisch|Reis|roh|Japan|Stäbchen
-Tiramisu|Kaffee|Löffelbiskuit|Mascarpone|Italien|Kakao
 Schokobrunnen|flüssig|Früchte|eintauchen|fließen|süß
 Gummibärchen|süß|bunt|Tier|Tüte|kauen
-Lakritz|schwarz|süß|Schnecke|Norden|Geschmack
 Zuckerwatte|Kirmes|rosa|klebrig|Stiel|süß
 Popcorn|Kino|Mais|platzen|Eimer|süß
 Lebkuchen|Weihnachten|Nürnberg|Gewürze|süß|Herz
 Schwarzwälder Kirschtorte|Sahne|Kuchen|Schokolade|Früchte|Süden
 Butterbrezel|Bayern|Salz|Lauge|Knoten|Gebäck
-Frühstücksbuffet|Hotel|morgens|Brötchen|Teller|selbst nehmen
-Cocktailschirmchen|Glas|Papier|bunt|Deko|klein
-Weißbier|Bayern|Glas|Weizen|Schaum|Brauerei
 Glühwein|heiß|Weihnachtsmarkt|rot|Tasse|Zimt
 Espresso|klein|Kaffee|Italien|stark|Tasse
-Kamillentee|krank|heiß|Beutel|Blüten|Magen
-Tomatensaft|Flugzeug|rot|Pfeffer|trinken|Gemüse
 Strohhalm|trinken|Glas|saugen|Plastik|Röhrchen
 Korkenzieher|Wein|Flasche|öffnen|drehen|Spirale
 Trinkgeld|Kellner|Restaurant|Prozent|zahlen|extra
 Vegetarier|Fleisch|Gemüse|Tiere|essen|verzichten
 Tiefkühlpizza|Ofen|gefroren|Karton|faul|Käse
-Chilischote|scharf|rot|brennen|Mexiko|Gewürz
-Wackelpudding|grün|Waldmeister|zittern|Gelatine|Nachtisch
-Dosenravioli|Büchse|Camping|Nudeln|Tomatensoße|Student
-Kaugummi|kauen|Blase|Minze|kleben|Schuh
 ` },
 { id: "freizeit", name: "Freizeit & Reisen", karten: `
 Ballermann|Mallorca|Sangria|Party|Strand|Schlager
@@ -200,7 +149,6 @@ Luftmatratze|aufblasen|Pumpe|schlafen|See|Gast
 Zelt|Camping|Heringe|Festival|schlafen|aufbauen
 Kreuzfahrt|Schiff|Meer|Kabine|Buffet|Hafen
 Reiseleiter|Gruppe|Schirm|Führung|Urlaub|Touristen
-Selfiestick|Foto|Handy|Stange|Arm|Tourist
 Achterbahn|Looping|schreien|Freizeitpark|schnell|Schienen
 Geisterbahn|gruselig|Kirmes|Skelett|fahren|erschrecken
 Riesenrad|Kirmes|hoch|drehen|Gondel|Aussicht
@@ -208,29 +156,22 @@ Autoscooter|Kirmes|rammen|fahren|Chip|Gummi
 Oktoberfest|München|Bier|Zelt|Dirndl|Maß
 Lederhose|Bayern|Tracht|Tier|kurz|Träger
 Skilift|Berg|Schnee|Winter|Sessel|hoch
-Wadenwickel|Fieber|Bein|nass|kalt|Tuch
 Fitnessstudio|Gewichte|trainieren|Januar|Vertrag|Muskeln
 Laufband|rennen|Fitnessstudio|Stelle|Gerät|joggen
 Yogamatte|Übung|rollen|Boden|entspannen|Gummi
 Elfmeter|Fußball|Tor|Schuss|Punkt|Foul
 Abseits|Fußball|Fahne|Linie|Regel|Stürmer
 Schiedsrichter|Pfeife|Karte|Fußball|pfeifen|neutral
-Eigentor|Fußball|falsch|Netz|Schuss|Mannschaft
 Bowlingkugel|Löcher|Kegel|schwer|rollen|Bahn
 Minigolf|Schläger|Bahn|Loch|Ball|klein
 Dartscheibe|Pfeil|werfen|Mitte|Kneipe|Punkte
 Tischkicker|Fußball|Stangen|drehen|Kneipe|Figuren
-Schachmatt|König|Brett|Spiel|Ende|Figur
-Puzzleteil|zusammensetzen|Bild|tausend|Rand|fehlen
 Escape Room|Rätsel|eingesperrt|Schlüssel|Stunde|Gruppe
 Fallschirm|springen|Flugzeug|Himmel|Leine|landen
-Tauchkurs|Wasser|Flasche|Meer|Luft|Fische
 Arschbombe|Schwimmbad|springen|spritzen|Wasser|Brett
 Bademeister|Schwimmbad|Pfeife|Turm|retten|Becken
 Sandburg|Strand|Eimer|Schaufel|Kinder|Meer
 Lagerfeuer|Holz|Stockbrot|Gitarre|warm|Flammen
-Angelrute|Fisch|Haken|Schnur|See|Köder
-Museum|Bilder|Kunst|leise|Ausstellung|alt
 Zaubertrick|Hut|Kaninchen|Magier|Karten|verschwinden
 Bauchredner|Puppe|Mund|Stimme|sprechen|Bühne
 ` },
@@ -240,12 +181,9 @@ Hashtag|Raute|Zeichen|posten|Wort|Trend
 Shitstorm|Internet|Kommentare|wütend|viele|Kritik
 Sprachnachricht|Handy|aufnehmen|anhören|lang|Mikrofon
 Familiengruppe|Chat|Tante|Nachrichten|Bilder|Handy
-Blaue Haken|gelesen|Chat|Nachricht|Farbe|antworten
 Autokorrektur|Handy|Wort|Fehler|falsch|schreiben
 Akku|leer|Handy|laden|Strom|Prozent
 Funkloch|Empfang|Handy|Netz|Land|Balken
-Katzenvideo|Tier|süß|Internet|klicken|Film
-Serienmarathon|Folge|schauen|Staffel|Sofa|hintereinander
 Spoiler|verraten|Ende|Film|Serie|vorher
 Werbepause|Fernsehen|Unterbrechung|Spot|Film|Toilette
 Reality-TV|Kamera|Sendung|echt|peinlich|Kandidaten
@@ -253,11 +191,9 @@ Dschungelcamp|Promis|Australien|Käfer|Prüfung|Januar
 Castingshow|Jury|singen|Kandidat|Talent|Fernsehen
 Quizshow|Frage|Antwort|gewinnen|Fernsehen|Moderator
 Tatort|Sonntag|Krimi|Kommissar|Mord|Fernsehen
-Nachrichtensprecher|Fernsehen|vorlesen|abends|Anzug|Studio
 Wetterbericht|Sonne|Regen|Karte|morgen|Vorhersage
 Eurovision Song Contest|singen|Länder|Punkte|Europa|Musik
 Schlager|Musik|Lied|mitsingen|Herz|Fernsehgarten
-Luftgitarre|spielen|Rock|unsichtbar|Instrument|Hände
 Boyband|Musik|Jungs|singen|tanzen|neunziger
 Horrorfilm|Angst|Blut|gruselig|Kino|schreien
 Zombie|tot|Gehirn|laufen|beißen|langsam
@@ -271,11 +207,9 @@ Roter Teppich|Stars|laufen|Premiere|Fotografen|Stoff
 Paparazzi|Fotos|Promis|verfolgen|Kamera|heimlich
 Fake News|falsch|Nachricht|Lüge|Internet|wahr
 Podcast|hören|reden|Folge|Mikrofon|Kopfhörer
-Videokonferenz|Kamera|Arbeit|stumm|Bildschirm|Kollegen
 Cookie-Banner|akzeptieren|Internet|Seite|klicken|Keks
 Künstliche Intelligenz|Computer|schlau|Roboter|Chat|Maschine
 Online-Shopping|Internet|kaufen|Paket|bestellen|Warenkorb
-Bewertung|Sterne|fünf|Restaurant|Meinung|Kommentar
 ` },
 { id: "promis", name: "Promis", karten: `
 Taylor Swift|Sängerin|Konzert|Tour|Fans|blond
@@ -312,100 +246,42 @@ Will Smith|Ohrfeige|Oscar|Bel-Air|Schauspieler|Men in Black
 Dwayne Johnson|The Rock|Wrestling|Glatze|Muskeln|Schauspieler
 Vin Diesel|Auto|Glatze|Fast and Furious|Familie|Schauspieler
 Sylvester Stallone|Rocky|Rambo|boxen|Schauspieler|Muskeln
-Keanu Reeves|Matrix|John Wick|nett|Schauspieler|Motorrad
 Morgan Freeman|Stimme|Gott|Schauspieler|alt|Erzähler
-Jennifer Lopez|Po|Sängerin|Ben Affleck|Latina|Bronx
-Jennifer Aniston|Friends|Rachel|Brad Pitt|Frisur|Schauspielerin
 Scarlett Johansson|Black Widow|Schauspielerin|Marvel|Stimme|blond
 Emma Watson|Hermine|Harry Potter|Schauspielerin|England|Belle
 Ryan Reynolds|Deadpool|Kanada|Blake Lively|Humor|Schauspieler
 George Clooney|Kaffee|Arzt|grau|Schauspieler|Ocean’s Eleven
-Marilyn Monroe|blond|Kleid|Lüftungsschacht|Kennedy|Schauspielerin
-Charlie Chaplin|Stummfilm|Schnurrbart|Hut|Stock|schwarz-weiß
-Oprah Winfrey|Talkshow|Fernsehen|reich|Moderatorin|Auto
 Michael Jordan|Basketball|Chicago|Schuhe|23|springen
-LeBron James|Basketball|Lakers|Dunk|King|NBA
-Muhammad Ali|boxen|Schmetterling|Biene|Größter|Ring
 Mike Tyson|Ohr|boxen|Tattoo|beißen|Tiger
 Tiger Woods|Golf|Raubkatze|Loch|Schläger|Affären
-Serena Williams|Tennis|Schwester|Venus|Schläger|Aufschlag
 Usain Bolt|schnell|Jamaika|Sprint|hundert Meter|Blitz
 Cristiano Ronaldo|Fußball|Portugal|Siu|sieben|Real Madrid
 Lionel Messi|Fußball|Argentinien|Barcelona|klein|zehn
-David Beckham|Fußball|Victoria|Spice Girls|England|Flanke
-Prinz Harry|Meghan|rothaarig|England|Königshaus|William
-Lady Diana|Prinzessin|Charles|Paris|England|Unfall
 Albert Einstein|Relativitätstheorie|Zunge|Physik|Genie|Haare
 Walt Disney|Micky Maus|Zeichentrick|Schloss|Freizeitpark|Film
-Stephen King|Horror|Bücher|Es|Autor|Shining
-Freddie Mercury|Queen|Schnurrbart|Sänger|Band|Bohemian Rhapsody
 Bob Marley|Reggae|Jamaika|Dreadlocks|kiffen|Sänger
 Ed Sheeran|rothaarig|Gitarre|Sänger|Shape of You|England
 Shakira|Hüften|Kolumbien|Waka Waka|Sängerin|Piqué
-MrBeast|YouTube|Geld|verschenken|Challenge|Videos
-Gordon Ramsay|Koch|fluchen|Küche|schreien|Restaurant
-Bruce Lee|Kung-Fu|gelb|Drache|kämpfen|China
-Jackie Chan|Kung-Fu|Stunts|China|Rush Hour|kämpfen
 ` },
 { id: "memes", name: "Memes", karten: `
-Rickroll|Lied|Link|achtziger|reinlegen|Never Gonna
-Doge|Hund|Shiba|Kryptowährung|wow|Coin
-Grumpy Cat|Katze|schlecht gelaunt|Gesicht|mürrisch|gucken
-Distracted Boyfriend|umdrehen|Freundin|andere Frau|Foto|hinterherschauen
-Woman Yelling at a Cat|schreien|Katze|Salat|Tisch|Frau
-Hide the Pain Harold|lächeln|alt|Schmerz|Ungarn|Stockfoto
-Success Kid|Baby|Faust|Strand|Erfolg|geschafft
-Disaster Girl|Feuer|Haus|grinsen|Mädchen|brennen
-This Is Fine|Feuer|Hund|Kaffee|alles gut|brennen
-Stonks|Börse|Aktien|Pfeil|Anzug|steigen
-Galaxy Brain|Gehirn|leuchten|schlau|Weltall|Stufen
-Trollface|grinsen|Gesicht|ärgern|Zeichnung|schwarz-weiß
-Facepalm|Hand|Stirn|Gesicht|dumm|schlagen
 Side Eye|gucken|Seite|Blick|Auge|skeptisch
-Nyan Cat|Regenbogen|Katze|fliegen|Weltall|Pixel
 Harlem Shake|tanzen|Helm|ausrasten|Video|New York
 Gangnam Style|Psy|Korea|reiten|tanzen|Sonnenbrille
 Ice Bucket Challenge|Eimer|kalt|Wasser|nominieren|Spende
-Mannequin Challenge|stillstehen|einfrieren|bewegen|Puppe|Video
-Planking|liegen|steif|Brett|Foto|Boden
 Bottle Flip|Flasche|werfen|drehen|landen|Wasser
 Fidget Spinner|drehen|Finger|Spielzeug|Kugellager|Schule
 Dabbing|Arm|Tanz|Ellenbogen|niesen|Pose
 Area 51|Aliens|Wüste|stürmen|geheim|USA
-Baby Shark|Lied|Hai|Kinder|Familie|Ohrwurm
-Chuck-Norris-Witz|stark|Karate|Schauspieler|Bart|unmöglich
-Deine-Mutter-Witz|beleidigen|fett|Mama|Schulhof|Spruch
-Flachwitz|schlecht|lachen|Wortspiel|Papa|Niveau
-Bielefeld-Verschwörung|Stadt|gibt es nicht|existieren|Theorie|Nordrhein-Westfalen
-Skibidi Toilet|Klo|Kopf|singen|Serie|Kinder
-Six Seven|Zahl|Hände|Schüler|Basketball|wiegen
 Rizz|flirten|Charisma|Charme|Frauen|anmachen
-Sigma|Alpha|einsamer Wolf|griechisch|Mann|Buchstabe
 NPC|Videospiel|Figur|Nebenrolle|steuern|Roboter
 Aura|Punkte|cool|minus|Ausstrahlung|Energie
 Brainrot|Gehirn|TikTok|verfaulen|dumm|Italien
 Red Flag|Fahne|Warnung|Dating|Farbe|Beziehung
 Main Character|Hauptrolle|Film|Mittelpunkt|Held|wichtig
-Delulu|verrückt|Wahnvorstellung|einbilden|Schwarm|träumen
 Cringe|peinlich|fremdschämen|unangenehm|Jugendwort|schlimm
-OK Boomer|alt|Generation|genervt|Eltern|jung
 Karen|Manager|Frisur|beschweren|Frau|Name
-Press F|Taste|Respekt|Beerdigung|Videospiel|Tastatur
 Sus|verdächtig|Raumschiff|Impostor|Videospiel|abstimmen
-Slay|Königin|super|Outfit|töten|abliefern
-Goofy|albern|Hund|Disney|tollpatschig|Jugendwort
-Ohio|Bundesstaat|USA|komisch|Amerika|seltsam
-Roman Empire|Rom|Männer|denken|Antike|Kaiser
-Demure|brav|achtsam|TikTok|zurückhaltend|schick
-Low Taper Fade|Frisur|Haare|Friseur|Nacken|kurz
 Dubai-Schokolade|Pistazie|teuer|süß|grün|Tafel
-Labubu|Plüsch|Anhänger|Zähne|Hype|sammeln
-Digga|Hamburg|Kumpel|Bruder|Anrede|Jugendsprache
-Ehrenmann|Jugendwort|korrekt|Respekt|guter Typ|Frau
-Läuft bei dir|Spruch|gut|rennen|Jugendwort|ironisch
-I bims|Jugendwort|falsch|ich bin|Rechtschreibung|vong
-Das crazy|verrückt|Jugendwort|Antwort|desinteressiert|krass
-Gen Z|jung|Generation|Handy|2000|Buchstabe
 ` },
 { id: "ab18", name: "Ab 18", ab18: true, karten: `
 BDSM|Abkürzung|fesseln|Schmerz|Domina|Shades of Grey
