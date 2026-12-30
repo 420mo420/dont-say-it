@@ -353,7 +353,6 @@ Doomscrolling|Handy|Nachrichten|stundenlang|Bett|Feed
 { id: "ab18", name: "Ab 18", ab18: true, karten: `
 BDSM|Abkürzung|fesseln|Schmerz|Domina|Shades of Grey
 Bondage|Seil|fesseln|Knoten|Bett|binden
-Fetisch|Vorliebe|Füße|Leder|Sex|erregen
 Pegging|Frau|Mann|Strap-on|hinten|umgekehrt
 Strap-on|umschnallen|Dildo|Gürtel|Frau|Gummi
 Dildo|Spielzeug|Gummi|Penis|Vibrator|Form
@@ -361,12 +360,9 @@ Analsex|hinten|Po|Loch|Gleitgel|Arsch
 Analplug|hinten|Po|Stöpsel|einführen|Spielzeug
 Penisring|Mann|hart|Spielzeug|länger|Finger
 Nippelklemmen|Brust|kneifen|Metall|Schmerz|Kette
-Knebel|Mund|Ball|sprechen|stumm|Domina
 Halsband|Hund|Leine|Leder|devot|Nacken
 Latexanzug|Gummi|eng|glänzend|schwarz|Fetisch
 Liebesschaukel|hängen|Decke|Sex|Schwerkraft|Gurte
-Andreaskreuz|fesseln|Holz|Buchstabe|Studio|Bahnübergang
-Devot|unterwürfig|gehorchen|Domina|dominant|dienen
 Keuschheitsgürtel|Schlüssel|Mittelalter|abschließen|Metall|Treue
 Darkroom|dunkel|Club|anonym|Sex|Licht
 Gloryhole|Loch|Wand|anonym|Toilette|Penis
@@ -378,11 +374,9 @@ Squirting|spritzen|Frau|nass|Orgasmus|Fontäne
 Creampie|Sahne|Kuchen|innen|Sperma|Porno
 Deepthroat|tief|Hals|blasen|schlucken|Mund
 Rimming|lecken|Po|Zunge|hinten|Hintern
-Fingern|Hand|Frau|einführen|Klitoris|Petting
 Handjob|Hand|Mann|runterholen|Penis|rubbeln
 Footjob|Füße|Zehen|Penis|reiben|Fetisch
 Selbstbefriedigung|Hand|allein|masturbieren|kommen|Porno
-Edging|Orgasmus|kurz davor|aufhören|hinauszögern|Rand
 Multipler Orgasmus|mehrfach|kommen|Frau|Höhepunkt|nacheinander
 Fake-Orgasmus|vortäuschen|spielen|Frau|stöhnen|kommen
 Vorspiel|vorher|küssen|Sex|streicheln|anheizen
@@ -391,7 +385,6 @@ Reiterstellung|oben|Pferd|Frau|sitzen|Cowgirl
 Reverse Cowgirl|Rücken|umgedreht|reiten|oben|Frau
 Scherenstellung|Beine|Frauen|schneiden|lesbisch|Papier
 Facesitting|Gesicht|sitzen|lecken|oben|Luft
-Tantra|Indien|langsam|atmen|Massage|spirituell
 Erotikmassage|Öl|nackt|Hände|Happy End|entspannen
 Happy End|Massage|Schluss|Hand|Thai|Märchen
 Callboy|bezahlen|Mann|buchen|Frau|Escort
@@ -400,9 +393,6 @@ Pornodarsteller|Film|Beruf|Sex|Kamera|Schauspieler
 Erotikmesse|Stand|Venus|Berlin|Halle|Sex
 Sexpuppe|aufblasen|Gummi|lebensecht|Silikon|allein
 Taschenmuschi|Mann|Spielzeug|Silikon|Vagina|Hand
-Womanizer|Klitoris|saugen|Frau|Spielzeug|Frauenheld
-Klitoris|Frau|Perle|Kitzler|Orgasmus|finden
-Schamlippen|unten|Frau|Mund|Vulva|außen
 Vorhaut|Beschneidung|Penis|ziehen|abschneiden|Eichel
 Eichel|Baum|Penis|Spitze|Eichhörnchen|Herbst
 Erektion|steif|hart|Penis|Ständer|Latte
@@ -456,7 +446,6 @@ Rollenspiel|verkleiden|Krankenschwester|spielen|Kostüm|Polizist
 Gleitgel|flutschen|Tube|feucht|Sex|glitschig
 Geschlechtskrankheit|jucken|anstecken|Arzt|Sex|Tripper
 Sexshop|Laden|Spielzeug|kaufen|Beate Uhse|Dildo
-Rotlichtviertel|Hamburg|Prostituierte|Amsterdam|Fenster|Reeperbahn
 Bordell|Puff|bezahlen|Prostituierte|Sex|Freier
 Sugardaddy|alt|reich|jünger|Geld|Zucker
 Toyboy|jünger|ältere|Frau|Spielzeug|Liebhaber
@@ -464,16 +453,12 @@ MILF|Mutter|heiß|älter|Abkürzung|reif
 OnlyFans|Abo|nackt|Bilder|Internet|Geld
 Jungfrau|erstes Mal|Sternzeichen|Sex|Maria|unberührt
 Samenspende|Becher|Bank|Kinder|Mann|Geld
-Erektionsstörung|schlaff|hängen|Mann|Viagra|klappen
 Intimrasur|unten|Haare|Klinge|glatt|Schamhaare
-Brazilian Waxing|Haare|Wachs|reißen|Schmerz|Intimbereich
-Intimpiercing|Ring|stechen|unten|Metall|Loch
 Arschgeweih|Tattoo|Rücken|neunziger|Steiß|Tribal
 Nippel|Brust|Warze|kalt|spitz|BH
 Silikonbrüste|OP|falsch|groß|Busen|Implantat
 Hodensack|Eier|Mann|hängen|Penis|Beutel
 Spanner|gucken|heimlich|Fernglas|Fenster|Voyeur
 Kopfkino|vorstellen|Fantasie|Film|Bilder|versaut
-Liebeskugeln|zwei|Beckenboden|Schnur|einführen|rund
 ` },
 ];
