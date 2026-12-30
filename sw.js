@@ -1,10 +1,10 @@
 // Legt das Spiel auf dem Handy ab, damit es auch ohne Internet startet.
-const LAGER = 'dont-say-it-1';
+const LAGER = 'dont-say-it-2';
 const DATEIEN = ['./', 'karten.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png'];
 const SCHRIFT = "https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@75..125,300..700&display=swap";
 addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(LAGER);
-  await c.addAll(DATEIEN);
+  await c.addAll(DATEIEN.map(u => new Request(u, { cache: 'reload' })));
   try {
     const r = await fetch(SCHRIFT), css = await r.clone().text();
     await c.put(SCHRIFT, r);
