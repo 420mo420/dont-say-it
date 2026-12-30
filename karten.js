@@ -416,86 +416,60 @@ Strap-on|umschnallen|Dildo|Gürtel|Frau|Gummi
 Dildo|Spielzeug|Gummi|Penis|Vibrator|Form
 Analsex|hinten|Po|Loch|Gleitgel|Arsch
 Analplug|hinten|Po|Stöpsel|einführen|Spielzeug
-Analkette|Kugeln|Perlen|hinten|Schnur|Po
 Penisring|Mann|hart|Spielzeug|länger|Finger
 Nippelklemmen|Brust|kneifen|Metall|Schmerz|Kette
-Reitgerte|Pferd|schlagen|Domina|Hintern|Leder
 Knebel|Mund|Ball|sprechen|stumm|Domina
 Halsband|Hund|Leine|Leder|devot|Nacken
 Latexanzug|Gummi|eng|glänzend|schwarz|Fetisch
 Liebesschaukel|hängen|Decke|Sex|Schwerkraft|Gurte
 Andreaskreuz|fesseln|Holz|Buchstabe|Studio|Bahnübergang
-Sadomaso|Schmerz|Peitsche|Lust|Abkürzung|quälen
 Devot|unterwürfig|gehorchen|Domina|dominant|dienen
-Switch|wechseln|dominant|devot|Nintendo|beides
-Aftercare|danach|kuscheln|BDSM|kümmern|reden
 Keuschheitsgürtel|Schlüssel|Mittelalter|abschließen|Metall|Treue
-Natursekt|pinkeln|gelb|Urin|Fetisch|trinken
 Darkroom|dunkel|Club|anonym|Sex|Licht
 Gloryhole|Loch|Wand|anonym|Toilette|Penis
 Gangbang|viele|Männer|eine|Gruppe|Sex
 Cuckold|zuschauen|Ehefrau|anderer|Mann|Hörner
 Partnertausch|Swinger|Paare|wechseln|andere|Sex
 Offene Beziehung|andere|erlaubt|Sex|treu|Regeln
-Polyamorie|mehrere|Liebe|offen|Beziehung|Partner
 Squirting|spritzen|Frau|nass|Orgasmus|Fontäne
 Creampie|Sahne|Kuchen|innen|Sperma|Porno
 Deepthroat|tief|Hals|blasen|schlucken|Mund
-Cunnilingus|lecken|Frau|Zunge|oral|Vulva
 Rimming|lecken|Po|Zunge|hinten|Hintern
-Fisting|Hand|Faust|einführen|Handschuh|tief
 Fingern|Hand|Frau|einführen|Klitoris|Petting
 Handjob|Hand|Mann|runterholen|Penis|rubbeln
 Footjob|Füße|Zehen|Penis|reiben|Fetisch
-Tittenfick|Brüste|zwischen|Penis|Busen|reiben
 Selbstbefriedigung|Hand|allein|masturbieren|kommen|Porno
 Edging|Orgasmus|kurz davor|aufhören|hinauszögern|Rand
 Multipler Orgasmus|mehrfach|kommen|Frau|Höhepunkt|nacheinander
 Fake-Orgasmus|vortäuschen|spielen|Frau|stöhnen|kommen
 Vorspiel|vorher|küssen|Sex|streicheln|anheizen
-Petting|fummeln|ohne Sex|streicheln|Hand|anfassen
 Doggystyle|hinten|Hund|Stellung|Knie|vier
 Reiterstellung|oben|Pferd|Frau|sitzen|Cowgirl
 Reverse Cowgirl|Rücken|umgedreht|reiten|oben|Frau
-Schubkarre|Garten|Stellung|Beine|halten|Rad
 Scherenstellung|Beine|Frauen|schneiden|lesbisch|Papier
-Sandwich-Stellung|zwei|Mitte|Dreier|Brot|gleichzeitig
 Facesitting|Gesicht|sitzen|lecken|oben|Luft
-Stellungswechsel|drehen|anders|Position|Sex|umdrehen
-Sex im Stehen|Wand|Stellung|hochheben|aufrecht|Beine
-Duschsex|Wasser|nass|rutschen|Bad|Seife
 Tantra|Indien|langsam|atmen|Massage|spirituell
 Erotikmassage|Öl|nackt|Hände|Happy End|entspannen
 Happy End|Massage|Schluss|Hand|Thai|Märchen
-Lapdance|Schoß|tanzen|Stripclub|sitzen|Geld
 Callboy|bezahlen|Mann|buchen|Frau|Escort
-Escort-Service|buchen|Begleitung|bezahlen|Hotel|Dame
-Webcam-Girl|Internet|live|Kamera|ausziehen|Trinkgeld
+Escort|buchen|Begleitung|bezahlen|Hotel|Dame
 Pornodarsteller|Film|Beruf|Sex|Kamera|Schauspieler
 Erotikmesse|Stand|Venus|Berlin|Halle|Sex
 Sexpuppe|aufblasen|Gummi|lebensecht|Silikon|allein
 Taschenmuschi|Mann|Spielzeug|Silikon|Vagina|Hand
 Womanizer|Klitoris|saugen|Frau|Spielzeug|Frauenheld
-Magic Wand|Zauberstab|Massage|Vibrator|Strom|Frau
 Klitoris|Frau|Perle|Kitzler|Orgasmus|finden
 Schamlippen|unten|Frau|Mund|Vulva|außen
 Vorhaut|Beschneidung|Penis|ziehen|abschneiden|Eichel
 Eichel|Baum|Penis|Spitze|Eichhörnchen|Herbst
 Erektion|steif|hart|Penis|Ständer|Latte
-Dauerständer|hart|Viagra|Stunden|Penis|Arzt
 Sperma|Samen|weiß|schlucken|Kinder|Mann
 Lusttropfen|vorher|Penis|feucht|schwanger|Flüssigkeit
-Frühzünder|schnell|kommen|Sekunden|Mann|Orgasmus
 Stöhnen|laut|Bett|Geräusch|Nachbarn|Orgasmus
 Dick Pic|Penis|Foto|schicken|ungefragt|Handy
 Sextape|filmen|Kamera|Promi|Video|veröffentlichen
-Booty Call|nachts|anrufen|Sex|Handy|spontan
 Cockblocker|stören|Kumpel|verhindern|flirten|Abend
 Safer Sex|Kondom|schützen|Krankheit|HIV|Verhütung
-Body Shot|Tequila|Bauchnabel|lecken|Salz|trinken
-Sexflaute|lange|kein|Paar|Trockenzeit|Bett
-Notgeil|Lust|dringend|verzweifelt|Druck|spitz
-Erotikroman|Buch|lesen|Shades of Grey|Liebe|heiß
 Kondom|Gummi|Verhütung|überziehen|Schutz|Packung
 One-Night-Stand|einmal|Nacht|Sex|Fremder|morgens
 Morgenlatte|aufwachen|hart|Penis|Mann|stehen
@@ -504,18 +478,14 @@ Swingerclub|tauschen|Paare|Sex|Buffet|Bademantel
 KitKatClub|Berlin|nackt|Techno|Latex|Schokolade
 Sexparty|viele|Club|nackt|Orgie|feiern
 Pornokino|Film|dunkel|Leinwand|Sitze|Männer
-Stundenhotel|kurz|Zimmer|mieten|Sex|Affäre
 Saunaclub|schwitzen|Bordell|Bademantel|Männer|bezahlen
 Dreier|zwei|Sex|Bett|Partner|Paar
 Orgie|viele|Sex|Rom|Gruppe|nackt
 Vibrator|Batterie|brummen|Spielzeug|Frau|Nachttisch
 Handschellen|Polizei|fesseln|Bett|Schlüssel|Handgelenk
-Augenbinde|sehen|verbinden|Tuch|dunkel|Bett
 Quickie|schnell|Sex|kurz|Minuten|zwischendurch
-Seitensprung|fremdgehen|betrügen|Affäre|Partner|heimlich
 Freundschaft plus|Sex|Beziehung|Kumpel|locker|Gefühle
 Dirty Talk|reden|versaut|Bett|Worte|flüstern
-Striptease|ausziehen|tanzen|Stange|Kleidung|nackt
 Stripclub|Stange|tanzen|nackt|Geldscheine|Frauen
 Strip-Poker|Karten|ausziehen|verlieren|nackt|Spiel
 FKK-Strand|nackt|baden|Ostsee|Badehose|Sand
@@ -526,14 +496,12 @@ Porno|Film|Sex|Internet|gucken|nackt
 Pornobalken|Schnurrbart|Oberlippe|siebziger|Mann|Haare
 Orgasmus|kommen|Höhepunkt|Sex|stöhnen|vortäuschen
 G-Punkt|finden|Frau|Stelle|Buchstabe|Orgasmus
-Libido|Lust|Sex|Trieb|Verlangen|Hormone
 Viagra|blau|Pille|Mann|hart|Potenz
 Knutschfleck|Hals|saugen|rot|küssen|Schal
 Zungenkuss|Mund|küssen|feucht|Lippen|Knutschen
 Kamasutra|Stellung|Indien|Buch|Sex|gelenkig
 Missionarsstellung|oben|Sex|klassisch|liegen|langweilig
-Löffelchenstellung|kuscheln|hinten|Seite|Besteck|liegen
-Neunundsechzig|Zahl|Stellung|oral|umgekehrt|gleichzeitig
+69|Zahl|Stellung|oral|umgekehrt|gleichzeitig
 Blowjob|Mund|oral|blasen|Penis|Knie
 Reizwäsche|Spitze|Unterwäsche|sexy|Dessous|Strapse
 Tanga|Unterhose|Schnur|Po|knapp|String
@@ -543,7 +511,6 @@ Fußfetisch|Zehen|lecken|Socken|Vorliebe|Füße
 Safeword|aufhören|Wort|Fesseln|vereinbaren|stopp
 Rollenspiel|verkleiden|Krankenschwester|spielen|Kostüm|Polizist
 Gleitgel|flutschen|Tube|feucht|Sex|glitschig
-Pille danach|Apotheke|Panne|schwanger|Verhütung|Notfall
 Geschlechtskrankheit|jucken|anstecken|Arzt|Sex|Tripper
 Sexshop|Laden|Spielzeug|kaufen|Beate Uhse|Dildo
 Rotlichtviertel|Hamburg|Prostituierte|Amsterdam|Fenster|Reeperbahn
@@ -552,12 +519,7 @@ Sugardaddy|alt|reich|jünger|Geld|Zucker
 Toyboy|jünger|ältere|Frau|Spielzeug|Liebhaber
 MILF|Mutter|heiß|älter|Abkürzung|reif
 OnlyFans|Abo|nackt|Bilder|Internet|Geld
-Tinder|wischen|App|Dating|Match|Flamme
-Anmachspruch|flirten|Bar|Himmel|gefallen|ansprechen
-Versöhnungssex|streiten|vertragen|Bett|Paar|danach
 Jungfrau|erstes Mal|Sternzeichen|Sex|Maria|unberührt
-Das erste Mal|Sex|entjungfern|nervös|Premiere|aufgeregt
-Vasektomie|Mann|Schnitt|Samen|Kinder|Urologe
 Samenspende|Becher|Bank|Kinder|Mann|Geld
 Erektionsstörung|schlaff|hängen|Mann|Viagra|klappen
 Intimrasur|unten|Haare|Klinge|glatt|Schamhaare
@@ -565,23 +527,10 @@ Brazilian Waxing|Haare|Wachs|reißen|Schmerz|Intimbereich
 Intimpiercing|Ring|stechen|unten|Metall|Loch
 Arschgeweih|Tattoo|Rücken|neunziger|Steiß|Tribal
 Nippel|Brust|Warze|kalt|spitz|BH
-Körbchengröße|BH|Brust|Buchstabe|messen|Doppel-D
 Silikonbrüste|OP|falsch|groß|Busen|Implantat
 Hodensack|Eier|Mann|hängen|Penis|Beutel
-Penislänge|Zentimeter|messen|Mann|Lineal|Größe
 Spanner|gucken|heimlich|Fernglas|Fenster|Voyeur
-Exhibitionist|Mantel|zeigen|nackt|Park|öffnen
-Mile High Club|Flugzeug|Toilette|Sex|Mitglied|hoch
-Sex im Auto|Rückbank|Parkplatz|beschlagen|eng|Fahrzeug
-Besenkammer|Abstellraum|Putzzeug|klein|eng|Sex
-Flaschendrehen|küssen|Kreis|zeigen|Party|Glas
-Wahrheit oder Pflicht|Spiel|Frage|Aufgabe|peinlich|wählen
 Kopfkino|vorstellen|Fantasie|Film|Bilder|versaut
-Feuchter Traum|schlafen|nachts|Bettlaken|nass|Orgasmus
-Beckenboden|Muskeln|anspannen|Übung|Geburt|Kegel
 Liebeskugeln|zwei|Beckenboden|Schnur|einführen|rund
-Aphrodisiakum|Lust|Austern|essen|Wirkung|anregend
-Nacktputzer|sauber|ausziehen|Wohnung|Lappen|Schürze
-Bettgeflüster|reden|leise|danach|Kissen|Paar
 ` },
 ];
