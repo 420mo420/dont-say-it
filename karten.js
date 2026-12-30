@@ -32,6 +32,17 @@ Konterbier|Kater|morgens|Alkohol|weitertrinken|helfen
 Kotzen|übergeben|Kloschüssel|Alkohol|schlecht|Magen
 Joint|kiffen|Gras|rauchen|drehen|Papers
 Fressflash|kiffen|Hunger|Chips|Kühlschrank|bekifft
+Dinner for One|Butler|Tiger|James|Miss Sophie|Fernsehen
+Vorglühen|trinken|vorher|Alkohol|Party|zu Hause
+Flunkyball|Bier|Flasche|werfen|Teams|Park
+Trinkspiel|Alkohol|Regeln|Karten|Bierpong|verlieren
+Jägermeister|Kräuter|Hirsch|Schnaps|grün|Shot
+Afterparty|danach|weiterfeiern|Club|morgens|Musik
+Happy Hour|Cocktail|billig|Bar|Uhrzeit|Getränke
+Tischfeuerwerk|drinnen|Silvester|klein|Konfetti|anzünden
+Mottoparty|verkleiden|Thema|Kostüm|feiern|Fasching
+Schaumparty|Club|nass|weiß|Seife|Mallorca
+Raucherpause|Zigarette|draußen|Kippe|kurz|Arbeit
 ` },
 { id: "alltag", name: "Alltag", karten: `
 Staubsauger|Boden|saugen|Beutel|putzen|Teppich
@@ -107,6 +118,21 @@ Lästern|reden|Rücken|schlecht|Tratsch|Freundin
 Fremdschämen|peinlich|andere|rot|Reality-TV|wegschauen
 Sauna|schwitzen|heiß|Handtuch|nackt|Aufguss
 Whirlpool|blubbern|heiß|Wasser|Wellness|Düsen
+IKEA|Möbel|Schweden|aufbauen|Köttbullar|Regal
+Tattoo|Haut|Nadel|stechen|Tinte|Motiv
+Schnarchen|Nacht|laut|schlafen|Nase|Geräusch
+Verschlafen|Wecker|zu spät|Bett|Arbeit|aufwachen
+Schwarzfahren|Ticket|Bahn|Kontrolle|Strafe|Bus
+Krankschreibung|Arzt|Arbeit|gelber Schein|Chef|zu Hause
+Kündigung|Job|Chef|entlassen|Vertrag|Arbeit
+WG-Zimmer|Mitbewohner|Studenten|Miete|Wohnung|teilen
+TÜV|Auto|Plakette|prüfen|Werkstatt|zwei Jahre
+Sperrmüll|Straße|abholen|Möbel|alt|wegwerfen
+Rolltreppe|Kaufhaus|Stufen|fahren|hoch|stehen
+Smalltalk|Wetter|reden|Gespräch|oberflächlich|Kollegen
+Augenringe|müde|dunkel|Schlaf|Concealer|Gesicht
+Nasenhaare|schneiden|Trimmer|rausgucken|zupfen|Opa
+Fußpilz|Schwimmbad|jucken|Creme|Zehen|Dusche
 ` },
 { id: "essen", name: "Essen & Trinken", karten: `
 Döner|Fleisch|Brot|Soße|Türkei|Spieß
@@ -136,6 +162,16 @@ Korkenzieher|Wein|Flasche|öffnen|drehen|Spirale
 Trinkgeld|Kellner|Restaurant|Prozent|zahlen|extra
 Vegetarier|Fleisch|Gemüse|Tiere|essen|verzichten
 Tiefkühlpizza|Ofen|gefroren|Karton|faul|Käse
+Käsespätzle|Schwaben|Nudeln|Zwiebeln|Allgäu|überbacken
+Pizza Hawaii|Ananas|Schinken|Streit|Italien|Belag
+Ketchup|rot|Tomate|Pommes|Heinz|Flasche
+Nutella|Schokolade|Brot|Haselnuss|Glas|Aufstrich
+Überraschungsei|Kinder|Schokolade|Spielzeug|gelb|Figur
+Spaghettieis|Vanille|Erdbeersoße|Nudeln|Eisdiele|Sahne
+Aperol Spritz|orange|Prosecco|Sommer|Italien|Glas
+Energydrink|Red Bull|wach|Dose|Koffein|Flügel
+Bubble Tea|Perlen|Strohhalm|Taiwan|Kugeln|süß
+Proteinshake|Fitnessstudio|Muskeln|Pulver|Eiweiß|trinken
 ` },
 { id: "freizeit", name: "Freizeit & Reisen", karten: `
 Ballermann|Mallorca|Sangria|Party|Strand|Schlager
@@ -174,6 +210,18 @@ Sandburg|Strand|Eimer|Schaufel|Kinder|Meer
 Lagerfeuer|Holz|Stockbrot|Gitarre|warm|Flammen
 Zaubertrick|Hut|Kaninchen|Magier|Karten|verschwinden
 Bauchredner|Puppe|Mund|Stimme|sprechen|Bühne
+Bungee-Jumping|Seil|springen|Brücke|tief|Mut
+Festival|Musik|Zelt|Bands|Camping|Sommer
+Moshpit|Konzert|schubsen|Metal|Kreis|springen
+Freibad|Sommer|schwimmen|Pommes|Becken|Liegewiese
+Wasserrutsche|Schwimmbad|runter|nass|Röhre|schnell
+Schlauchboot|paddeln|aufblasen|Gummi|See|Luft
+Strandliege|Handtuch|reservieren|Sonne|Meer|Hotel
+All-inclusive|Hotel|Buffet|Armband|Urlaub|umsonst
+Flugmodus|Handy|Flugzeug|Internet|ausschalten|offline
+Las Vegas|Casino|USA|Wüste|heiraten|Nevada
+Casino|Geld|Roulette|Poker|spielen|Las Vegas
+Paintball|Farbe|schießen|Kugeln|Maske|Team
 ` },
 { id: "medien", name: "Medien & Netz", karten: `
 Influencer|Follower|Werbung|berühmt|posten|Geld
@@ -210,6 +258,17 @@ Podcast|hören|reden|Folge|Mikrofon|Kopfhörer
 Cookie-Banner|akzeptieren|Internet|Seite|klicken|Keks
 Künstliche Intelligenz|Computer|schlau|Roboter|Chat|Maschine
 Online-Shopping|Internet|kaufen|Paket|bestellen|Warenkorb
+TikTok|Videos|tanzen|China|App|scrollen
+WhatsApp|Nachricht|grün|schreiben|Chat|Handy
+Netflix|Serien|streamen|Chill|Abo|rot
+Screenshot|Handy|Bildschirm|Foto|speichern|Tasten
+Alexa|Amazon|Lautsprecher|Sprache|fragen|Musik
+True Crime|Mord|Podcast|Fall|echt|Mörder
+Pokémon|Pikachu|fangen|Karten|Ball|Ash
+Mario Kart|Nintendo|Rennen|Banane|Luigi|fahren
+Harry Potter|Zauberer|Hogwarts|Brille|Narbe|Voldemort
+Titanic|Schiff|Eisberg|untergehen|DiCaprio|Film
+SpongeBob|Schwamm|gelb|Ananas|Patrick|Meer
 ` },
 { id: "promis", name: "Promis", karten: `
 Taylor Swift|Sängerin|Konzert|Tour|Fans|blond
@@ -262,6 +321,10 @@ Walt Disney|Micky Maus|Zeichentrick|Schloss|Freizeitpark|Film
 Bob Marley|Reggae|Jamaika|Dreadlocks|kiffen|Sänger
 Ed Sheeran|rothaarig|Gitarre|Sänger|Shape of You|England
 Shakira|Hüften|Kolumbien|Waka Waka|Sängerin|Piqué
+Travis Scott|Rapper|Kylie Jenner|Astroworld|Autotune|Houston
+Zendaya|Spider-Man|Euphoria|Tom Holland|Dune|Schauspielerin
+Robert Downey Jr.|Iron Man|Marvel|Avengers|Sherlock Holmes|Schauspieler
+Heidi Klum|Model|Topmodel|Foto|Halloween|Tom Kaulitz
 ` },
 { id: "memes", name: "Memes", karten: `
 Side Eye|gucken|Seite|Blick|Auge|skeptisch
@@ -282,6 +345,10 @@ Cringe|peinlich|fremdschämen|unangenehm|Jugendwort|schlimm
 Karen|Manager|Frisur|beschweren|Frau|Name
 Sus|verdächtig|Raumschiff|Impostor|Videospiel|abstimmen
 Dubai-Schokolade|Pistazie|teuer|süß|grün|Tafel
+Ick|Date|eklig|Abturner|plötzlich|peinlich
+Glow-up|hübscher|früher|Verwandlung|Pubertät|besser
+FOMO|verpassen|Angst|Party|dabei sein|Abkürzung
+Doomscrolling|Handy|Nachrichten|stundenlang|Bett|Feed
 ` },
 { id: "ab18", name: "Ab 18", ab18: true, karten: `
 BDSM|Abkürzung|fesseln|Schmerz|Domina|Shades of Grey
